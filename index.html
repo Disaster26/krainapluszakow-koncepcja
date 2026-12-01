@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Pluszaki i maskotki dla dzieci - sklep Kraina Pluszaków</title>
+<meta name="description" content="Misie, duże maskotki do 100 cm, pluszowe poduszki i zabawki interaktywne. Darmowa dostawa od 200 zł, gratisy do zakupów od 150 zł.">
+<link rel="canonical" href="https://krainapluszakow.pl/">
+<link rel="icon" href="img/logo.webp">
+<link rel="preload" href="fonts/fraunces-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/kot-czarny-640.webp" media="(max-width:759px)">
+<style>
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Nunito";font-weight:400 700;font-display:swap;src:url(fonts/nunito-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Nunito";font-weight:400 700;font-display:swap;src:url(fonts/nunito-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--choc:#4A2A08;--choc-2:#3A2207;--head:#3A2207;--ink:#2E241B;--muted:#6B5E52;--caramel:#C67C47;--btn:#A9561C;--btn-h:#8F4714;--cream:#F5D8BA;--gray:#F3F4F6;--line:#E5E7EB;--w:1320px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Nunito",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;color:var(--head);font-weight:600;line-height:1.12;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.2vw,44px)}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;background:var(--btn);color:#fff;font:700 17px/1 "Nunito",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--btn-h)}
+.btn.jasny{background:#fff;color:var(--choc-2)}
+.btn.jasny:hover{background:var(--cream)}
+/* pasek informacji */
+.info{background:var(--choc);color:#F7E6D3;font-size:14px;text-align:center;padding:8px 16px}
+.info b{color:#fff}
+/* nagłówek */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:84px}
+.logo img{width:138px;height:auto}
+.menu{display:flex;gap:26px;font-weight:700;font-size:16px}
+.menu a{text-decoration:none;color:var(--head);padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover,.menu a[aria-current]{border-color:var(--caramel)}
+.szukaj{margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--gray);border-radius:12px;padding:0 14px;height:44px;width:240px;color:var(--muted)}
+.szukaj input{border:0;background:none;font:inherit;font-size:15px;width:100%;outline:none;color:var(--ink)}
+.koszyk{position:relative;display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;color:var(--head)}
+.koszyk svg{width:30px;height:30px}
+.koszyk .ile{position:absolute;left:18px;top:-4px;min-width:20px;height:20px;border-radius:10px;background:var(--btn);color:#fff;font-size:12px;display:grid;place-items:center;padding:0 5px}
+.burger{display:none;background:none;border:0;font:700 16px "Nunito",sans-serif;color:var(--head);padding:10px 0;cursor:pointer}
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;height:calc(100svh - 84px - 37px);min-height:560px;max-height:1080px;overflow:hidden;background:var(--choc)}
+.hero picture,.hero img{width:100%;height:100%}
+.hero img{object-fit:cover}
+.hero .k1 img{object-position:46% 40%}
+.hero .k2 img{object-position:55% 45%}
+.hero .k3 img{object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,22,6,0) 28%,rgba(40,22,6,.6) 55%,rgba(40,22,6,.92) 100%),linear-gradient(90deg,rgba(40,22,6,.45) 0,rgba(40,22,6,0) 60%);pointer-events:none}
+.hero .tekst{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 0 clamp(36px,6vh,72px)}
+.hero h1{color:#fff;font-size:clamp(40px,4.6vw,76px);max-width:15ch}
+.hero p{color:#FBEBDD;font-size:clamp(17px,1.35vw,21px);max-width:44ch;margin:18px 0 28px}
+.hero .przyciski{display:flex;gap:12px;flex-wrap:wrap}
+/* korzyści */
+.korzysci{border-bottom:1px solid var(--line)}
+.korzysci ul{list-style:none;margin:0 auto;padding:22px 20px;max-width:var(--w);display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.korzysci li{font-size:15px;color:var(--muted);line-height:1.4}
+.korzysci b{display:block;color:var(--head);font-size:17px}
+/* sekcje */
+section{padding:clamp(56px,7vw,104px) 0}
+.naglowek{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:32px}
+.naglowek p{margin:10px 0 0;color:var(--muted);max-width:52ch}
+.strzalki{display:flex;gap:8px}
+.strzalki button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--head);font-size:22px;line-height:1}
+.strzalki button:hover{border-color:var(--caramel)}
+/* kategorie - sylwetka z uszkami */
+.kategorie{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.kat{text-decoration:none;text-align:center}
+.kat .ksz{aspect-ratio:100/118;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 118'%3E%3Ccircle cx='21' cy='17' r='15'/%3E%3Ccircle cx='79' cy='17' r='15'/%3E%3Crect x='0' y='12' width='100' height='106' rx='26'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 118'%3E%3Ccircle cx='21' cy='17' r='15'/%3E%3Ccircle cx='79' cy='17' r='15'/%3E%3Crect x='0' y='12' width='100' height='106' rx='26'/%3E%3C/svg%3E") center/100% 100% no-repeat;background:var(--gray);overflow:hidden}
+.kat img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.kat:hover img{transform:scale(1.04)}
+.kat h3{font-size:20px;margin-top:14px}
+.kat span{font-size:14px;color:var(--muted)}
+/* produkty */
+.szara{background:var(--gray)}
+.tor{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*22px)/4);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;cursor:grab}
+.tor::-webkit-scrollbar{display:none}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.prod{scroll-snap-align:start;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.prod .fot{aspect-ratio:1;overflow:hidden;background:#fff;position:relative}
+.prod .fot img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.prod .fot.bez img{object-fit:contain;padding:8%}
+.prod .opis{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod h3{font-family:"Nunito",sans-serif;font-weight:700;font-size:17px;line-height:1.35;color:var(--ink)}
+.cena{font-weight:700;font-size:19px;color:var(--head);margin-top:auto}
+.cena s{color:var(--muted);font-weight:400;font-size:15px;margin-left:6px}
+.prod .dodaj{margin-top:10px;min-height:46px;border-radius:10px;border:1.5px solid var(--choc-2);background:#fff;color:var(--choc-2);font:700 15px "Nunito",sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.prod .dodaj:hover,.prod .dodaj.ok{background:var(--choc-2);color:#fff}
+.znaczek{position:absolute;left:12px;top:12px;background:var(--btn);color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:8px}
+/* promocja - ciemna sekcja, miś zagląda zza krawędzi */
+.promo{position:relative;background:var(--choc);color:#F7E6D3;padding:0;margin-top:64px}
+.uszy{position:absolute;left:50%;top:-54px;transform:translateX(-50%);width:210px;height:56px;color:var(--choc)}
+.promo .wrap{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(28px,5vw,80px);padding-top:clamp(48px,6vw,88px);padding-bottom:clamp(48px,6vw,88px)}
+.promo h2{color:#fff}
+.promo p{font-size:18px;max-width:46ch}
+.promo .cenaduza{font-family:"Fraunces",serif;font-size:44px;color:#fff;font-weight:600;margin:18px 0 26px}
+.promo .cenaduza s{font-family:"Nunito",sans-serif;font-size:20px;color:#E2A06F;font-weight:400;margin-left:12px}
+.promo .fotp{border-radius:22px;overflow:hidden;aspect-ratio:1}
+.promo .fotp img{width:100%;height:100%;object-fit:cover}
+/* duże pluszaki */
+.duze{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.duze .prod{background:var(--gray)}
+.duze .prod .fot{aspect-ratio:4/5}
+.wym{font-size:14px;color:var(--muted)}
+/* o nas */
+.onas .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);align-items:center}
+.onas .fotk{border-radius:22px;overflow:hidden;aspect-ratio:5/4}
+.onas .fotk img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.onas p{color:var(--muted);font-size:18px;margin:18px 0 0}
+.onas ul{margin:20px 0 30px;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;font-weight:700;color:var(--head)}
+.onas li{padding-left:22px;position:relative}
+.onas li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:50%;background:var(--caramel);box-shadow:-4px -5px 0 -2px var(--caramel),4px -5px 0 -2px var(--caramel)}
+.szkoly{margin-top:22px;font-size:16px;color:var(--muted)}
+.szkoly a{color:var(--btn);font-weight:700}
+/* newsletter */
+.news{background:var(--gray);padding:clamp(44px,5vw,72px) 0}
+.news .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.news h2{font-size:clamp(26px,2.6vw,36px)}
+.news p{margin:8px 0 0;color:var(--muted)}
+.news form{display:flex;gap:10px;flex:1;max-width:520px;min-width:280px}
+.news input{flex:1;min-width:0;height:52px;border:1px solid var(--line);border-radius:12px;padding:0 16px;font:inherit;background:#fff}
+/* stopka */
+footer{position:relative;background:#fff;border-top:1px solid var(--line);padding:56px 0 28px;font-size:15px;color:var(--muted)}
+.stopka{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.stopka h3{font-family:"Nunito",sans-serif;font-size:16px;font-weight:700;color:var(--head);margin-bottom:12px}
+.stopka ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:var(--btn)}
+.dol{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:40px;padding-top:22px;color:var(--muted)}
+@media (min-width:1800px){:root{--w:1480px}}
+/* telefon */
+@media (max-width:1180px){
+ .menu{gap:18px;font-size:15px}.szukaj{width:180px}
+ .kategorie{grid-template-columns:repeat(3,1fr)}
+ .tor{grid-auto-columns:calc((100% - 2*22px)/3)}
+}
+@media (max-width:980px){
+ .menu,.szukaj{display:none}
+ .burger{display:block;margin-left:auto}
+ .menu.otw{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:#fff;padding:12px 20px 20px;border-bottom:1px solid var(--line);gap:4px;font-size:18px}
+ .menu.otw a{padding:12px 0;border-bottom:1px solid var(--line)}
+ .korzysci ul{grid-template-columns:repeat(2,1fr)}
+ .promo .wrap,.onas .wrap{grid-template-columns:1fr}
+ .duze{grid-template-columns:repeat(2,1fr)}
+ .stopka{grid-template-columns:1fr 1fr}
+}
+@media (max-width:759px){
+ body{font-size:16px}
+ .info{font-size:12.5px;padding:7px 12px}
+ .top .wrap{height:60px;gap:16px}
+ .logo img{width:104px}
+ .hero{display:flex;flex-direction:column;height:auto;min-height:0;max-height:none;grid-template-columns:none}
+ .hero .k2,.hero .k3{display:none}
+ .hero .k1{height:min(400px,52svh);flex:none}
+ .hero::after{background:linear-gradient(180deg,rgba(74,42,8,0) 0,rgba(74,42,8,0) calc(min(400px,52svh) - 150px),var(--choc) min(400px,52svh))}
+ .hero .tekst{position:relative;margin-top:-104px;padding:0 0 26px}
+ .hero h1{font-size:clamp(29px,8.4vw,36px)}
+ .hero p{font-size:15.5px;margin:10px 0 18px;line-height:1.5}
+ .hero .przyciski{gap:10px}
+ .hero .btn{min-height:48px;padding:0 18px;font-size:16px;flex:1}
+ .korzysci ul{padding:18px 20px;gap:14px}
+ .korzysci li{font-size:13.5px}.korzysci b{font-size:15px}
+ .naglowek{margin-bottom:22px}
+ .strzalki{display:none}
+ .kategorie{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:42%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:14px;margin-right:-20px;padding-right:20px}
+ .kategorie::-webkit-scrollbar{display:none}
+ .kat{scroll-snap-align:start}
+ .kat h3{font-size:17px}
+ .tor{grid-auto-columns:72%;gap:14px;margin-right:-20px;padding-right:20px}
+ .duze{gap:14px}
+ .duze .prod .opis{padding:12px 12px 14px}
+ .prod h3{font-size:15.5px}
+ .promo .cenaduza{font-size:36px}
+ .onas ul{grid-template-columns:1fr}
+ .news form{flex-direction:column}
+ .news input{flex:none}
+ .stopka{gap:24px 16px}
+ .stopka>div:first-child{grid-column:1/-1}
+}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+</style>
+</head>
+<body>
+<div class="info">Darmowa dostawa od <b>200 zł</b> · Gratisy do zakupów od <b>150 zł</b></div>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="./" aria-label="Kraina Pluszaków - strona główna"><img src="img/logo.webp" width="365" height="205" alt="Kraina Pluszaków - sklep z zabawkami"></a>
+  <nav class="menu" id="menu" aria-label="Menu główne">
+   <a href="#kategorie">Maskotki</a>
+   <a href="#kategorie">Poduszki pluszowe</a>
+   <a href="#bestsellery">Zabawki interaktywne</a>
+   <a href="#kategorie">Książki</a>
+   <a href="#o-nas">O nas</a>
+   <a href="#kontakt">Kontakt</a>
+  </nav>
+  <label class="szukaj"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg><input type="search" placeholder="Szukaj pluszaka" aria-label="Szukaj w sklepie"></label>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <a class="koszyk" href="#bestsellery" aria-label="Koszyk"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="3.6"/><circle cx="22" cy="8" r="3.6"/><path d="M6 12h20l-1.6 15.2a2 2 0 0 1-2 1.8H9.6a2 2 0 0 1-2-1.8z" fill="#fff"/><path d="M12 17c0 2.4 1.8 4 4 4s4-1.6 4-4"/></svg><span class="ile" id="ile">0</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0" aria-label="Kraina Pluszaków">
+ <picture class="k1"><source media="(max-width:759px)" srcset="img/kot-czarny-640.webp 640w, img/kot-czarny-1000.webp 1000w, img/kot-czarny-1254.webp 1254w" sizes="100vw"><img src="img/kot-czarny-1000.webp" srcset="img/kot-czarny-640.webp 640w, img/kot-czarny-1000.webp 1000w, img/kot-czarny-1254.webp 1254w" sizes="34vw" width="1254" height="1254" alt="Dziecko przytula czarnego kota 80 cm" fetchpriority="high"></picture>
+ <picture class="k2"><img src="img/tost-1000.webp" srcset="img/tost-640.webp 640w, img/tost-1000.webp 1000w, img/tost-1254.webp 1254w" sizes="34vw" width="1254" height="1254" alt="Dziewczynka z poduszką Tost z jajkiem 80 cm"></picture>
+ <picture class="k3"><img src="img/piesek-1000.webp" srcset="img/piesek-640.webp 640w, img/piesek-1000.webp 1000w" sizes="34vw" width="1024" height="1024" alt="Chłopiec przytula maskotkę Piesek stojący 50 cm"></picture>
+ <div class="tekst"><div class="wrap">
+  <h1>Pluszaki i maskotki, które same proszą się o przytulenie</h1>
+  <p>Misie, duże maskotki do 100 cm, pluszowe poduszki i zabawki interaktywne. Bezpieczne, starannie wykonane, dla małych i dużych.</p>
+  <div class="przyciski"><a class="btn" href="#kategorie">Zobacz pluszaki</a><a class="btn jasny" href="#bestsellery">Bestsellery</a></div>
+ </div></div>
+</section>
+
+<div class="korzysci"><ul>
+ <li><b>Darmowa dostawa</b>przy zamówieniu od 200 zł</li>
+ <li><b>Gratis do paczki</b>przy zakupach od 150 zł</li>
+ <li><b>Wysyłka w 24 h</b>i bezpieczne płatności online</li>
+ <li><b>Zwroty i reklamacje</b>zasady opisane w jednym miejscu</li>
+</ul></div>
+
+<section id="kategorie">
+ <div class="wrap">
+  <div class="naglowek"><div><h2>Wybierz swoją krainę</h2><p>Od małych misiów po maskotki większe od dziecka. Każda kategoria to inny rodzaj przytulania.</p></div></div>
+  <div class="kategorie">
+   <a class="kat" href="#"><div class="ksz"><img src="img/pingwin-400.webp" width="400" height="400" loading="lazy" alt="Maskotka pingwinek"></div><h3>Maskotki zwierzęta</h3><span>11 produktów</span></a>
+   <a class="kat" href="#"><div class="ksz"><img src="img/tygrys-bialy-400.webp" width="400" height="400" loading="lazy" alt="Realistyczny biały tygrys 100 cm"></div><h3>Maskotki realistyczne</h3><span>5 produktów</span></a>
+   <a class="kat" href="#"><div class="ksz"><img src="img/chmurka-400.webp" width="400" height="400" loading="lazy" alt="Poduszka pluszowa chmurka"></div><h3>Poduszki pluszowe</h3><span>9 produktów</span></a>
+   <a class="kat" href="#"><div class="ksz"><img src="img/pies-robot-400.webp" width="400" height="400" loading="lazy" alt="Interaktywny pies-robot"></div><h3>Zabawki interaktywne</h3><span>11 produktów</span></a>
+   <a class="kat" href="#"><div class="ksz"><img src="img/zyrafa-400.webp" width="400" height="400" loading="lazy" alt="Książka Z żyrafą przez świat"></div><h3>Książki dla dzieci</h3><span>6 produktów</span></a>
+   <a class="kat" href="#"><div class="ksz"><img src="img/plecak-400.webp" width="400" height="400" loading="lazy" alt="Plecak-torebka kotek"></div><h3>Akcesoria dla dzieci</h3><span>1 produkt</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="szara" id="bestsellery">
+ <div class="wrap">
+  <div class="naglowek"><div><h2>Bestsellery</h2><p>Najchętniej wybierane przez rodziców, dziadków i chrzestnych.</p></div><div class="strzalki"><button type="button" data-tor="t1" data-k="-1" aria-label="Poprzednie">&#8249;</button><button type="button" data-tor="t1" data-k="1" aria-label="Następne">&#8250;</button></div></div>
+  <div class="tor" id="t1">
+   <article class="prod"><div class="fot"><span class="znaczek">-10 zł</span><img src="img/gramofon-640.webp" width="640" height="640" loading="lazy" alt="Magiczny gramofon dla dzieci"></div><div class="opis"><h3>Magiczny gramofon dla dzieci</h3><div class="cena">159,90 zł<s>169,90 zł</s></div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/chomik-640.webp" width="640" height="640" loading="lazy" alt="Maskotka chomik z kocem"></div><div class="opis"><h3>Maskotka chomik z kocem 33 cm</h3><div class="cena">69,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/auto-sciana-640.webp" width="640" height="640" loading="lazy" alt="Auto jeżdżące po ścianie"></div><div class="opis"><h3>Auto jeżdżące po ścianie</h3><div class="cena">79,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/kotek-rozowy-640.webp" width="640" height="640" loading="lazy" alt="Maskotka kotek różowy 60 cm"></div><div class="opis"><h3>Maskotka kotek różowy 60 cm</h3><div class="cena">89,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/dj-640.webp" width="640" height="640" loading="lazy" alt="Interaktywny DJ jeżdżący"></div><div class="opis"><h3>Interaktywny DJ jeżdżący</h3><div class="cena">64,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot bez"><img src="img/kosz-400.webp" width="400" height="413" loading="lazy" alt="Uciekający kosz na śmieci"></div><div class="opis"><h3>Uciekający kosz na śmieci</h3><div class="cena">74,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot bez"><img src="img/pies-gryzacy-400.webp" width="400" height="346" loading="lazy" alt="Gra Wściekły gryzący pies"></div><div class="opis"><h3>Wściekły gryzący pies</h3><div class="cena">59,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/wyklejanki-640.webp" width="640" height="640" loading="lazy" alt="Mozaikowe wyklejanki Potworki"></div><div class="opis"><h3>Mozaikowe wyklejanki - Potworki</h3><div class="cena">14,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="promo" aria-labelledby="promo-h">
+ <svg class="uszy" viewBox="0 0 150 40" aria-hidden="true"><circle cx="30" cy="30" r="22" fill="currentColor"/><circle cx="120" cy="30" r="22" fill="currentColor"/><circle cx="30" cy="31" r="11" fill="#C67C47"/><circle cx="120" cy="31" r="11" fill="#C67C47"/><rect x="0" y="34" width="150" height="6" fill="currentColor"/></svg>
+ <div class="wrap">
+  <div>
+   <h2 id="promo-h">Magiczny gramofon z bajkami po polsku</h2>
+   <p>50 płyt: 44 bajki i opowieści po polsku oraz 6 spokojnych melodii. Dziecko samo wybiera płytę, przekręca ramię i słucha, bez ekranu i bez Wi-Fi. Do końca roku w niższej cenie.</p>
+   <div class="cenaduza">159,90 zł<s>169,90 zł</s></div>
+   <a class="btn jasny" href="#bestsellery">Dodaj do koszyka</a>
+  </div>
+  <div class="fotp"><img src="img/gramofon-1000.webp" srcset="img/gramofon-640.webp 640w, img/gramofon-1000.webp 1000w, img/gramofon-1254.webp 1254w" sizes="(max-width:980px) 92vw, 46vw" width="1254" height="1254" loading="lazy" alt="Dziewczynka słucha bajki z magicznego gramofonu"></div>
+ </div>
+</section>
+
+<section id="duze">
+ <div class="wrap">
+  <div class="naglowek"><div><h2>Duże do przytulania</h2><p>Realistyczne maskotki 90-100 cm. Często większe od dziecka, które je dostaje.</p></div></div>
+  <div class="duze">
+   <article class="prod"><div class="fot"><img src="img/tygrys-640.webp" width="640" height="640" loading="lazy" alt="Maskotka tygrys 100 cm"></div><div class="opis"><h3>Maskotka tygrys</h3><span class="wym">100 cm</span><div class="cena">149,99 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/tygrys-bialy-640.webp" width="640" height="640" loading="lazy" alt="Maskotka tygrys biały 100 cm"></div><div class="opis"><h3>Maskotka tygrys biały</h3><span class="wym">100 cm</span><div class="cena">189,99 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/gepard-640.webp" width="640" height="640" loading="lazy" alt="Maskotka gepard 100 cm"></div><div class="opis"><h3>Maskotka gepard</h3><span class="wym">100 cm</span><div class="cena">140,00 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/jelen-640.webp" width="640" height="640" loading="lazy" alt="Maskotka jeleń 90 cm"></div><div class="opis"><h3>Maskotka jeleń</h3><span class="wym">90 cm</span><div class="cena">140,00 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="szara" id="poduszki">
+ <div class="wrap">
+  <div class="naglowek"><div><h2>Pluszowe przekąski</h2><p>Chleb, tost z jajkiem, marchewka. Poduszki, które rozśmieszają przy każdym przytuleniu.</p></div><div class="strzalki"><button type="button" data-tor="t2" data-k="-1" aria-label="Poprzednie">&#8249;</button><button type="button" data-tor="t2" data-k="1" aria-label="Następne">&#8250;</button></div></div>
+  <div class="tor" id="t2">
+   <article class="prod"><div class="fot"><img src="img/tost-640.webp" width="640" height="640" loading="lazy" alt="Maskotka tost z jajkiem 80 cm"></div><div class="opis"><h3>Maskotka tost z jajkiem 80 cm</h3><div class="cena">80,00 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/chleb-640.webp" width="640" height="640" loading="lazy" alt="Maskotka bochenek chleba 55 cm"></div><div class="opis"><h3>Maskotka bochenek chleba 55 cm</h3><div class="cena">54,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/marchewka-640.webp" width="640" height="640" loading="lazy" alt="Maskotka marchewka 50 cm"></div><div class="opis"><h3>Maskotka marchewka 50 cm</h3><div class="cena">64,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/muchomor-640.webp" width="640" height="640" loading="lazy" alt="Maskotka muchomor 55 cm"></div><div class="opis"><h3>Maskotka muchomor 55 cm</h3><div class="cena">64,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/baklazan-640.webp" width="640" height="640" loading="lazy" alt="Maskotka bakłażan 65 cm"></div><div class="opis"><h3>Maskotka bakłażan 65 cm</h3><div class="cena">64,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/chmurka-640.webp" width="640" height="640" loading="lazy" alt="Maskotka chmurka 40 cm"></div><div class="opis"><h3>Maskotka chmurka 40 cm</h3><div class="cena">49,90 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+   <article class="prod"><div class="fot"><img src="img/rakieta-640.webp" width="640" height="640" loading="lazy" alt="Maskotka rakieta 55 cm"></div><div class="opis"><h3>Maskotka rakieta 55 cm</h3><div class="cena">49,99 zł</div><button class="dodaj" type="button">Do koszyka</button></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="onas" id="o-nas">
+ <div class="wrap">
+  <div class="fotk"><img src="img/mis-koc-1000.webp" srcset="img/mis-koc-640.webp 640w, img/mis-koc-1000.webp 1000w" sizes="(max-width:980px) 92vw, 46vw" width="1024" height="1024" loading="lazy" alt="Chłopiec przytula misia z kocem"></div>
+  <div>
+   <h2>Coś więcej niż zwykłe zabawki</h2>
+   <p>Naszą pasją są pluszaki i maskotki, które zachwycają nie tylko miękkością, ale też różnorodnością form. Dbamy o to, żeby każdy produkt był bezpieczny, starannie wykonany i dawał radość zarówno najmłodszym, jak i starszym miłośnikom pluszaków.</p>
+   <ul><li>Realistyczne maskotki</li><li>Pluszowe kocyki i poduszki</li><li>Maskotki tematyczne</li><li>Zabawki rozwijające wyobraźnię</li></ul>
+   <a class="btn" href="#kategorie">Przejdź do sklepu</a>
+   <p class="szkoly">Kupują Państwo dla szkoły lub przedszkola? <a href="#kontakt">Zobacz ofertę dla placówek</a></p>
+  </div>
+ </div>
+</section>
+
+<div class="news"><div class="wrap">
+ <div><h2>Nowe pluszaki jako pierwsi</h2><p>Raz na jakiś czas krótka wiadomość o nowościach i promocjach.</p></div>
+ <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Dziękujemy!'"><input type="email" placeholder="Twój adres e-mail" aria-label="Adres e-mail" required><button class="btn" type="submit">Zapisz się</button></form>
+</div></div>
+</main>
+
+<footer id="kontakt">
+ <div class="wrap">
+  <div class="stopka">
+   <div><img src="img/logo.webp" width="365" height="205" alt="Kraina Pluszaków" style="width:120px" loading="lazy"><p style="margin:14px 0 0;max-width:30ch">Sklep internetowy z pluszakami, maskotkami i zabawkami dla dzieci.</p></div>
+   <div><h3>Sklep</h3><ul><li><a href="#kategorie">Kategorie</a></li><li><a href="#bestsellery">Bestsellery</a></li><li><a href="#">Koszyk</a></li><li><a href="#">Ulubione</a></li><li><a href="#">Blog</a></li></ul></div>
+   <div><h3>Informacje</h3><ul><li><a href="#">Regulamin sklepu</a></li><li><a href="#">Polityka prywatności</a></li><li><a href="#">Dla szkół i przedszkoli</a></li><li><a href="#">Zwroty i reklamacje</a></li></ul></div>
+   <div><h3>Wysyłka</h3><ul><li><a href="#">Koszty wysyłki</a></li><li><a href="#">Sposoby wysyłki</a></li><li><a href="#">Darmowa wysyłka</a></li><li><a href="#">Kontakt</a></li></ul></div>
+  </div>
+  <div class="dol"><span>© 2026 Kraina Pluszaków</span>
+  <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=krainapluszakow.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+ </div>
+</footer>
+
+<script defer src="app.js"></script>
+</body>
+</html>
