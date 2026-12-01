@@ -52,9 +52,9 @@ h2{font-size:clamp(28px,3.2vw,44px)}
 .hero .k1 img{object-position:46% 40%}
 .hero .k2 img{object-position:55% 45%}
 .hero .k3 img{object-position:50% 40%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,22,6,0) 28%,rgba(40,22,6,.6) 55%,rgba(40,22,6,.92) 100%),linear-gradient(90deg,rgba(40,22,6,.45) 0,rgba(40,22,6,0) 60%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,22,6,0) 22%,rgba(40,22,6,.62) 44%,rgba(40,22,6,.85) 62%,rgba(40,22,6,.94) 100%),linear-gradient(90deg,rgba(40,22,6,.5) 0,rgba(40,22,6,0) 62%);pointer-events:none}
 .hero .tekst{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 0 clamp(36px,6vh,72px)}
-.hero h1{color:#fff;font-size:clamp(40px,4.6vw,76px);max-width:15ch}
+.hero h1{color:#fff;text-shadow:0 1px 18px rgba(40,22,6,.35);font-size:clamp(40px,4.6vw,76px);max-width:15ch}
 .hero p{color:#FBEBDD;font-size:clamp(17px,1.35vw,21px);max-width:44ch;margin:18px 0 28px}
 .hero .przyciski{display:flex;gap:12px;flex-wrap:wrap}
 /* korzyści */
@@ -152,13 +152,14 @@ footer{position:relative;background:#fff;border-top:1px solid var(--line);paddin
 }
 @media (max-width:759px){
  body{font-size:16px}
- .info{font-size:12.5px;padding:7px 12px}
+ .info{font-size:12.5px;padding:7px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ @media (max-width:380px){.info{font-size:11.5px}}
  .top .wrap{height:60px;gap:16px}
  .logo img{width:104px}
  .hero{display:flex;flex-direction:column;height:auto;min-height:0;max-height:none;grid-template-columns:none}
  .hero .k2,.hero .k3{display:none}
  .hero .k1{height:min(400px,52svh);flex:none}
- .hero::after{background:linear-gradient(180deg,rgba(74,42,8,0) 0,rgba(74,42,8,0) calc(min(400px,52svh) - 150px),var(--choc) min(400px,52svh))}
+ .hero::after{background:linear-gradient(180deg,rgba(74,42,8,0) 0,rgba(74,42,8,0) calc(min(400px,52svh) - 240px),rgba(74,42,8,.82) calc(min(400px,52svh) - 112px),var(--choc) min(400px,52svh))}
  .hero .tekst{position:relative;margin-top:-104px;padding:0 0 26px}
  .hero h1{font-size:clamp(29px,8.4vw,36px)}
  .hero p{font-size:15.5px;margin:10px 0 18px;line-height:1.5}
@@ -196,7 +197,7 @@ footer{position:relative;background:#fff;border-top:1px solid var(--line);paddin
 </style>
 </head>
 <body>
-<div class="info">Darmowa dostawa od <b>200 zł</b> · Gratisy do zakupów od <b>150 zł</b></div>
+<div class="info">Darmowa dostawa od <b>200&nbsp;zł</b> · Gratisy do zakupów od <b>150&nbsp;zł</b></div>
 <header class="top">
  <div class="wrap">
   <a class="logo" href="./" aria-label="Kraina Pluszaków - strona główna"><img src="img/logo.webp" width="365" height="205" alt="Kraina Pluszaków - sklep z zabawkami"></a>
